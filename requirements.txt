@@ -1,0 +1,24 @@
+# Temel Görüntü İşleme ve Yardımcı Paketler
+numpy>=1.24.0
+opencv-python-headless>=4.8.0
+Pillow>=10.0.0
+matplotlib>=3.7.0
+pandas>=2.0.0
+
+# Derin Öğrenme / Tespit (Ders Uygulamalarıyla Uyumlu)
+ultralytics>=8.4.0
+
+# OCR (Seçime göre aktif edilir)
+pytesseract>=0.3.10
+# paddlepaddle
+# paddleocr>=2.7.0
+
+# İlaç Adı Eşleştirme
+rapidfuzz>=3.5.0
+
+# Sesli Çıktı (TTS - Seçime göre aktif edilir)
+gTTS>=2.5.0
+# edge-tts>=6.1.12
+
+# Demo Arayüzü
+gradio>=4.0.0

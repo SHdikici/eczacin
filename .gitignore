@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.env
+
+# Jupyter / Colab checkpoints
+.ipynb_checkpoints/
+
+# IDE & OS
+.DS_Store
+.vscode/
+.idea/
+
+# Datasets & large binary files (keep folder structure via README/.gitkeep)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/yolo/*
+!data/yolo/.gitkeep
+*.zip
+*.tar.gz
+
+# Model weights & training runs
+models/*.pt
+models/*.onnx
+!models/.gitkeep
+runs/
+outputs/audio/*
+!outputs/audio/.gitkeep
+outputs/figures/*
+!outputs/figures/.gitkeep
+outputs/logs/*
+!outputs/logs/.gitkeep
+
+# Temporary office lock files
+~$*.docx
+~$*.xlsx
