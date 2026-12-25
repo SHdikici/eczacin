@@ -4,6 +4,15 @@ YZM209 – Sayısal Görüntü İşleme dersi kapsamında geliştirilen; telefon
 
 > Çalışma ortamı: **Google Colab** (veri `zip` olarak yüklenir).
 
+## Seçilen Teknolojiler
+
+- **Tespit / Düzleştirme:** `YOLO26n-OBB` (Ultralytics yönlü kutu tespiti)
+- **Klasik Görüntü İşleme:** OpenCV (gri tonlama, Gauss, CLAHE, adaptif eşikleme, perspektif düzleştirme, morfoloji)
+- **OCR:** `Tesseract` (`tur` Türkçe dil paketi)
+- **Eşleştirme:** `rapidfuzz` (sağlanan veriden oluşturulan `data/ilac_listesi.csv`)
+- **Sesli Çıktı (TTS):** `edge-tts` (`gTTS` yedekli)
+- **Arayüz:** `Gradio` (`share=True` ile Colab canlı demo)
+
 ## Proje Klasör Yapısı
 
 ```text

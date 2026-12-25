@@ -5,20 +5,18 @@ Pillow>=10.0.0
 matplotlib>=3.7.0
 pandas>=2.0.0
 
-# Derin Öğrenme / Tespit (Ders Uygulamalarıyla Uyumlu)
+# Derin Öğrenme / Yönlü Kutu Tespiti (YOLO26-OBB)
 ultralytics>=8.4.0
 
-# OCR (Seçime göre aktif edilir)
+# OCR (Colab'da sistem paketi: tesseract-ocr, tesseract-ocr-tur)
 pytesseract>=0.3.10
-# paddlepaddle
-# paddleocr>=2.7.0
 
 # İlaç Adı Eşleştirme
 rapidfuzz>=3.5.0
 
-# Sesli Çıktı (TTS - Seçime göre aktif edilir)
-gTTS>=2.5.0
-# edge-tts>=6.1.12
+# Sesli Çıktı (TTS)
+edge-tts>=6.1.12
+gTTS>=2.5.0  # yedek
 
 # Demo Arayüzü
 gradio>=4.0.0
